@@ -2,6 +2,8 @@
 
 The classic arcade snake, right in your browser. Eat, grow, get faster — don't crash.
 
+**Try it live:** https://rohan-rusho.github.io/snake-game/
+
 ## Features
 
 - Canvas snake on a 22×22 grid
